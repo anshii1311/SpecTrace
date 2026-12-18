@@ -1,0 +1,6 @@
+{
+  "name": "SpecTrace",
+  "description": "Technical PDF question-answering workbench with multimodal retrieval across text, tables, and figures, verified page citations, conflict detection, iterative search, and evidence-gated abstention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
